@@ -1,0 +1,15 @@
+{
+  "name": "Praxis",
+  "short_name": "Praxis",
+  "description": "Cours, aide aux devoirs, simulateurs et révisions du CM2 à la L1, sans compte ni connexion.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#4F46E5",
+  "lang": "fr",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }],
+  "shortcuts": [
+    { "name": "Réviser mes flashcards", "url": "./?tab=flashcards" },
+    { "name": "Photo d'un devoir", "url": "./?tab=photo" }
+  ]
+}

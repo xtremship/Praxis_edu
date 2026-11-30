@@ -1,0 +1,15 @@
+/* Feuille de style partagée des pages légales (pas de police externe). */
+:root { --bg: #F8FAFC; --fg: #172036; --muted: #4B5568; --accent: #2347D9; --line: #DCE2EC; --todo: #FFF4D6; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0F1524; --fg: #E8EDF7; --muted: #A9B3C7; --accent: #7EA2FF; --line: #2A3550; --todo: #3A3216; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 4px; }
+h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+p, li { color: var(--fg); }
+.muted { color: var(--muted); font-size: .9rem; }
+a { color: var(--accent); }
+.todo { background: var(--todo); padding: 0 4px; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+.back { display: inline-block; margin-bottom: 24px; }
