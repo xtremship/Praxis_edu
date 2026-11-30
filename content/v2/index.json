@@ -1,6 +1,6 @@
 {
  "schema_version": "eduplateforme/content@2",
- "generated_at": "2026-11-20T22:14:27.686Z",
+ "generated_at": "2026-11-30T22:10:04.199Z",
  "quotas": {
   "min_exercises_per_theme": 50,
   "min_exercises_per_level": 10,
