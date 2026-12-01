@@ -1,4 +1,4 @@
-// Éduplateforme fonctionne uniquement en ligne : ce service worker remplace l'ancien (mode hors ligne).
+// Praxis fonctionne uniquement en ligne : ce service worker remplace l'ancien (mode hors ligne).
 // Il vide les caches, se désinscrit et recharge les pages ouvertes pour qu'elles passent par le réseau.
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => {

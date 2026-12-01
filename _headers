@@ -1,5 +1,7 @@
-# En-têtes HTTP lus par Cloudflare Pages (et Netlify) au déploiement.
-# Ce fichier n'a aucun effet en local (npm run dev / preview).
+# En-têtes HTTP lus par Cloudflare Pages ou Netlify au déploiement.
+# SANS EFFET sur GitHub Pages (hébergeur actuel), ni en local (npm run dev / preview).
+# Sur GitHub Pages, la politique de sécurité du contenu (CSP) est posée par une balise <meta> dans index.html.
+# Garder les deux en accord : scripts/content-checks.ts le vérifie.
 
 # Fichiers du code : leur nom change à chaque build, on peut donc les garder un an.
 /assets/*
