@@ -1,6 +1,6 @@
 {
  "schema_version": "praxis/content@2",
- "generated_at": "2026-11-30T23:08:51.087Z",
+ "generated_at": "2026-12-05T13:41:27.682Z",
  "quotas": {
   "min_exercises_per_theme": 50,
   "min_exercises_per_level": 10,
@@ -1756,6 +1756,123 @@
    "path": "danse/tle/danse.tle.pratique_artistique.json",
    "counts": {
     "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "science_donnees",
+   "level": "l2",
+   "theme_id": "science_donnees.l2.apprentissage_automatique",
+   "path": "science_donnees/l2/science_donnees.l2.apprentissage_automatique.json",
+   "counts": {
+    "exercises": 17,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "science_donnees",
+   "level": "l2",
+   "theme_id": "science_donnees.l2.programmation_et_bases_de_donnees",
+   "path": "science_donnees/l2/science_donnees.l2.programmation_et_bases_de_donnees.json",
+   "counts": {
+    "exercises": 17,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "science_donnees",
+   "level": "l2",
+   "theme_id": "science_donnees.l2.statistique",
+   "path": "science_donnees/l2/science_donnees.l2.statistique.json",
+   "counts": {
+    "exercises": 17,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "science_donnees",
+   "level": "l3",
+   "theme_id": "science_donnees.l3.apprentissage_automatique",
+   "path": "science_donnees/l3/science_donnees.l3.apprentissage_automatique.json",
+   "counts": {
+    "exercises": 17,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "science_donnees",
+   "level": "l3",
+   "theme_id": "science_donnees.l3.programmation_et_bases_de_donnees",
+   "path": "science_donnees/l3/science_donnees.l3.programmation_et_bases_de_donnees.json",
+   "counts": {
+    "exercises": 17,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "science_donnees",
+   "level": "l3",
+   "theme_id": "science_donnees.l3.statistique",
+   "path": "science_donnees/l3/science_donnees.l3.statistique.json",
+   "counts": {
+    "exercises": 17,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "science_donnees",
+   "level": "m1",
+   "theme_id": "science_donnees.m1.apprentissage_automatique",
+   "path": "science_donnees/m1/science_donnees.m1.apprentissage_automatique.json",
+   "counts": {
+    "exercises": 17,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "science_donnees",
+   "level": "m1",
+   "theme_id": "science_donnees.m1.programmation_et_bases_de_donnees",
+   "path": "science_donnees/m1/science_donnees.m1.programmation_et_bases_de_donnees.json",
+   "counts": {
+    "exercises": 17,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "science_donnees",
+   "level": "m1",
+   "theme_id": "science_donnees.m1.statistique",
+   "path": "science_donnees/m1/science_donnees.m1.statistique.json",
+   "counts": {
+    "exercises": 17,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -5182,6 +5299,84 @@
    }
   },
   {
+   "subject": "histoire_geo",
+   "level": "1re",
+   "theme_id": "histoire_geo.1re.emc",
+   "path": "histoire_geo/1re/histoire_geo.1re.emc.json",
+   "counts": {
+    "exercises": 25,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "histoire_geo",
+   "level": "1re",
+   "theme_id": "histoire_geo.1re.geographie",
+   "path": "histoire_geo/1re/histoire_geo.1re.geographie.json",
+   "counts": {
+    "exercises": 25,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "histoire_geo",
+   "level": "1re",
+   "theme_id": "histoire_geo.1re.histoire",
+   "path": "histoire_geo/1re/histoire_geo.1re.histoire.json",
+   "counts": {
+    "exercises": 25,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "histoire_geo",
+   "level": "tle",
+   "theme_id": "histoire_geo.tle.emc",
+   "path": "histoire_geo/tle/histoire_geo.tle.emc.json",
+   "counts": {
+    "exercises": 25,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "histoire_geo",
+   "level": "tle",
+   "theme_id": "histoire_geo.tle.geographie",
+   "path": "histoire_geo/tle/histoire_geo.tle.geographie.json",
+   "counts": {
+    "exercises": 25,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "histoire_geo",
+   "level": "tle",
+   "theme_id": "histoire_geo.tle.histoire",
+   "path": "histoire_geo/tle/histoire_geo.tle.histoire.json",
+   "counts": {
+    "exercises": 25,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
    "subject": "hlp",
    "level": "1re",
    "theme_id": "hlp.1re.litterature",
@@ -6691,6 +6886,110 @@
   },
   {
    "subject": "maths",
+   "level": "l2",
+   "theme_id": "maths.l2.algebre",
+   "path": "maths/l2/maths.l2.algebre.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "maths",
+   "level": "l2",
+   "theme_id": "maths.l2.analyse",
+   "path": "maths/l2/maths.l2.analyse.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "maths",
+   "level": "l2",
+   "theme_id": "maths.l2.statistiques_et_probabilites",
+   "path": "maths/l2/maths.l2.statistiques_et_probabilites.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "maths",
+   "level": "l2",
+   "theme_id": "maths.l2.suites_numeriques",
+   "path": "maths/l2/maths.l2.suites_numeriques.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "maths",
+   "level": "l3",
+   "theme_id": "maths.l3.algebre",
+   "path": "maths/l3/maths.l3.algebre.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "maths",
+   "level": "l3",
+   "theme_id": "maths.l3.analyse",
+   "path": "maths/l3/maths.l3.analyse.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "maths",
+   "level": "l3",
+   "theme_id": "maths.l3.statistiques_et_probabilites",
+   "path": "maths/l3/maths.l3.statistiques_et_probabilites.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "maths",
+   "level": "l3",
+   "theme_id": "maths.l3.suites_numeriques",
+   "path": "maths/l3/maths.l3.suites_numeriques.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "maths",
    "level": "tle",
    "theme_id": "maths.tle.algebre",
    "path": "maths/tle/maths.tle.algebre.json",
@@ -7393,6 +7692,84 @@
   },
   {
    "subject": "nsi",
+   "level": "l2",
+   "theme_id": "nsi.l2.algorithmique_et_programmation",
+   "path": "nsi/l2/nsi.l2.algorithmique_et_programmation.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "nsi",
+   "level": "l2",
+   "theme_id": "nsi.l2.donnees_et_codage",
+   "path": "nsi/l2/nsi.l2.donnees_et_codage.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "nsi",
+   "level": "l2",
+   "theme_id": "nsi.l2.reseaux_web_et_societe_numerique",
+   "path": "nsi/l2/nsi.l2.reseaux_web_et_societe_numerique.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "nsi",
+   "level": "l3",
+   "theme_id": "nsi.l3.algorithmique_et_programmation",
+   "path": "nsi/l3/nsi.l3.algorithmique_et_programmation.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "nsi",
+   "level": "l3",
+   "theme_id": "nsi.l3.donnees_et_codage",
+   "path": "nsi/l3/nsi.l3.donnees_et_codage.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "nsi",
+   "level": "l3",
+   "theme_id": "nsi.l3.reseaux_web_et_societe_numerique",
+   "path": "nsi/l3/nsi.l3.reseaux_web_et_societe_numerique.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "nsi",
    "level": "tle",
    "theme_id": "nsi.tle.algorithmique_et_programmation",
    "path": "nsi/tle/nsi.tle.algorithmique_et_programmation.json",
@@ -8004,6 +8381,58 @@
   },
   {
    "subject": "physique_chimie",
+   "level": "l2",
+   "theme_id": "physique_chimie.l2.constitution_et_transformations_de_la_matiere",
+   "path": "physique_chimie/l2/physique_chimie.l2.constitution_et_transformations_de_la_matiere.json",
+   "counts": {
+    "exercises": 13,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "physique_chimie",
+   "level": "l2",
+   "theme_id": "physique_chimie.l2.mouvement_et_interactions",
+   "path": "physique_chimie/l2/physique_chimie.l2.mouvement_et_interactions.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "physique_chimie",
+   "level": "l2",
+   "theme_id": "physique_chimie.l2.ondes_et_signaux",
+   "path": "physique_chimie/l2/physique_chimie.l2.ondes_et_signaux.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "physique_chimie",
+   "level": "l2",
+   "theme_id": "physique_chimie.l2.energie",
+   "path": "physique_chimie/l2/physique_chimie.l2.energie.json",
+   "counts": {
+    "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "physique_chimie",
    "level": "tle",
    "theme_id": "physique_chimie.tle.energie",
    "path": "physique_chimie/tle/physique_chimie.tle.energie.json",
@@ -8048,6 +8477,71 @@
    "path": "physique_chimie/tle/physique_chimie.tle.ondes_et_signaux.json",
    "counts": {
     "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "philosophie",
+   "level": "tle",
+   "theme_id": "philosophie.tle.culture_et_nature",
+   "path": "philosophie/tle/philosophie.tle.culture_et_nature.json",
+   "counts": {
+    "exercises": 50,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "philosophie",
+   "level": "tle",
+   "theme_id": "philosophie.tle.existence_humaine",
+   "path": "philosophie/tle/philosophie.tle.existence_humaine.json",
+   "counts": {
+    "exercises": 50,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "philosophie",
+   "level": "tle",
+   "theme_id": "philosophie.tle.la_connaissance",
+   "path": "philosophie/tle/philosophie.tle.la_connaissance.json",
+   "counts": {
+    "exercises": 50,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "philosophie",
+   "level": "tle",
+   "theme_id": "philosophie.tle.methode_et_reperes",
+   "path": "philosophie/tle/philosophie.tle.methode_et_reperes.json",
+   "counts": {
+    "exercises": 50,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "philosophie",
+   "level": "tle",
+   "theme_id": "philosophie.tle.morale_et_politique",
+   "path": "philosophie/tle/philosophie.tle.morale_et_politique.json",
+   "counts": {
+    "exercises": 50,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -8594,6 +9088,84 @@
    "path": "ses/l1/ses.l1.sociologie_et_science_politique.json",
    "counts": {
     "exercises": 10,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "ses",
+   "level": "l2",
+   "theme_id": "ses.l2.econometrie",
+   "path": "ses/l2/ses.l2.econometrie.json",
+   "counts": {
+    "exercises": 25,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "ses",
+   "level": "l2",
+   "theme_id": "ses.l2.macroeconomie",
+   "path": "ses/l2/ses.l2.macroeconomie.json",
+   "counts": {
+    "exercises": 25,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "ses",
+   "level": "l2",
+   "theme_id": "ses.l2.microeconomie",
+   "path": "ses/l2/ses.l2.microeconomie.json",
+   "counts": {
+    "exercises": 25,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "ses",
+   "level": "l3",
+   "theme_id": "ses.l3.econometrie",
+   "path": "ses/l3/ses.l3.econometrie.json",
+   "counts": {
+    "exercises": 25,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "ses",
+   "level": "l3",
+   "theme_id": "ses.l3.macroeconomie",
+   "path": "ses/l3/ses.l3.macroeconomie.json",
+   "counts": {
+    "exercises": 25,
+    "exam_pool": 8,
+    "exams": 2,
+    "course": 1,
+    "ai_verified": 0
+   }
+  },
+  {
+   "subject": "ses",
+   "level": "l3",
+   "theme_id": "ses.l3.microeconomie",
+   "path": "ses/l3/ses.l3.microeconomie.json",
+   "counts": {
+    "exercises": 25,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,

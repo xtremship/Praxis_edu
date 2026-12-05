@@ -1,7 +1,7 @@
 {
   "name": "Praxis",
   "short_name": "Praxis",
-  "description": "Cours, aide aux devoirs, simulateurs et révisions du CM2 à la L1, sans compte ni connexion.",
+  "description": "Cours, aide aux devoirs, simulateurs et révisions du CM2 au M1, sans compte ni connexion.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#F8FAFC",
