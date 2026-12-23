@@ -1,6 +1,6 @@
 {
  "schema_version": "praxis/content@2",
- "generated_at": "2026-12-07T10:09:36.037Z",
+ "generated_at": "2026-12-23T10:49:17.617Z",
  "quotas": {
   "min_exercises_per_theme": 50,
   "min_exercises_per_level": 10,
