@@ -1,6 +1,6 @@
 {
  "schema_version": "praxis/content@2",
- "generated_at": "2026-12-23T11:12:57.220Z",
+ "generated_at": "2026-12-23T11:33:40.508Z",
  "quotas": {
   "min_exercises_per_theme": 50,
   "min_exercises_per_level": 10,
@@ -6448,7 +6448,7 @@
    "theme_id": "maths.1re.analyse",
    "path": "maths/1re/maths.1re.analyse.json",
    "counts": {
-    "exercises": 17,
+    "exercises": 19,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -6461,7 +6461,7 @@
    "theme_id": "maths.1re.statistiques_et_probabilites",
    "path": "maths/1re/maths.1re.statistiques_et_probabilites.json",
    "counts": {
-    "exercises": 10,
+    "exercises": 11,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -6474,7 +6474,7 @@
    "theme_id": "maths.1re.suites_numeriques",
    "path": "maths/1re/maths.1re.suites_numeriques.json",
    "counts": {
-    "exercises": 17,
+    "exercises": 18,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -6513,7 +6513,7 @@
    "theme_id": "maths.2nde.nombres_et_calculs",
    "path": "maths/2nde/maths.2nde.nombres_et_calculs.json",
    "counts": {
-    "exercises": 10,
+    "exercises": 11,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -6552,7 +6552,7 @@
    "theme_id": "maths.2nde.statistiques_et_probabilites",
    "path": "maths/2nde/maths.2nde.statistiques_et_probabilites.json",
    "counts": {
-    "exercises": 10,
+    "exercises": 12,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
