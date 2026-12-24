@@ -1,6 +1,6 @@
 {
  "schema_version": "praxis/content@2",
- "generated_at": "2026-12-05T13:41:27.682Z",
+ "generated_at": "2026-12-24T21:20:03.948Z",
  "quotas": {
   "min_exercises_per_theme": 50,
   "min_exercises_per_level": 10,
@@ -6448,7 +6448,7 @@
    "theme_id": "maths.1re.analyse",
    "path": "maths/1re/maths.1re.analyse.json",
    "counts": {
-    "exercises": 17,
+    "exercises": 19,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -6461,7 +6461,7 @@
    "theme_id": "maths.1re.statistiques_et_probabilites",
    "path": "maths/1re/maths.1re.statistiques_et_probabilites.json",
    "counts": {
-    "exercises": 10,
+    "exercises": 11,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -6474,7 +6474,7 @@
    "theme_id": "maths.1re.suites_numeriques",
    "path": "maths/1re/maths.1re.suites_numeriques.json",
    "counts": {
-    "exercises": 17,
+    "exercises": 18,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -6513,7 +6513,7 @@
    "theme_id": "maths.2nde.nombres_et_calculs",
    "path": "maths/2nde/maths.2nde.nombres_et_calculs.json",
    "counts": {
-    "exercises": 10,
+    "exercises": 11,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -6552,7 +6552,7 @@
    "theme_id": "maths.2nde.statistiques_et_probabilites",
    "path": "maths/2nde/maths.2nde.statistiques_et_probabilites.json",
    "counts": {
-    "exercises": 10,
+    "exercises": 12,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -6708,7 +6708,7 @@
    "theme_id": "maths.5e.nombres_et_calculs",
    "path": "maths/5e/maths.5e.nombres_et_calculs.json",
    "counts": {
-    "exercises": 10,
+    "exercises": 11,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -6734,7 +6734,7 @@
    "theme_id": "maths.6e.geometrie",
    "path": "maths/6e/maths.6e.geometrie.json",
    "counts": {
-    "exercises": 9,
+    "exercises": 11,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -6747,7 +6747,7 @@
    "theme_id": "maths.6e.grandeurs_et_mesures",
    "path": "maths/6e/maths.6e.grandeurs_et_mesures.json",
    "counts": {
-    "exercises": 13,
+    "exercises": 14,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -6760,7 +6760,7 @@
    "theme_id": "maths.6e.nombres_et_calculs",
    "path": "maths/6e/maths.6e.nombres_et_calculs.json",
    "counts": {
-    "exercises": 10,
+    "exercises": 12,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
@@ -6773,7 +6773,7 @@
    "theme_id": "maths.6e.proportionnalite_et_donnees",
    "path": "maths/6e/maths.6e.proportionnalite_et_donnees.json",
    "counts": {
-    "exercises": 17,
+    "exercises": 19,
     "exam_pool": 8,
     "exams": 2,
     "course": 1,
